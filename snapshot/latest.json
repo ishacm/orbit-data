@@ -1,24 +1,24 @@
 {
  "schemaVersion": 2,
- "version": "20261225T122122Z-2a8f4503",
- "syncedAt": "2026-12-25T12:21:22Z",
- "generatedAt": "2026-12-25T12:21:22Z",
+ "version": "20261226T114557Z-3d22efbc",
+ "syncedAt": "2026-12-26T11:45:57Z",
+ "generatedAt": "2026-12-26T11:45:57Z",
  "universe": {
-  "path": "snapshot/20261225T122122Z-2a8f4503/universe.json",
-  "sha256": "b478d679bc484ed00524927fd14f13de24d0b17dfd2bb16697b21c19bfb5027a",
-  "bytes": 39302
+  "path": "snapshot/20261226T114557Z-3d22efbc/universe.json",
+  "sha256": "088997478c29aefc0b6904aecbbc009c4274d378810a4e518927461c02f0bef6",
+  "bytes": 39232
  },
  "archive": {
-  "path": "snapshot/20261225T122122Z-2a8f4503/archive.json",
-  "sha256": "fbbdd1db64ac412c98940263cd1465ec0cd6009b4401e0bf4fc0b684aafbcf77",
-  "bytes": 1524886
+  "path": "snapshot/20261226T114557Z-3d22efbc/archive.json",
+  "sha256": "bd9a527a959eb7eaf8a5db47ccdef68e13fdbd6bcd458110953951a06bf1cc35",
+  "bytes": 1492781
  },
  "previous": [
+  "20261225T122122Z-2a8f4503",
   "20261224T123526Z-ad82e7d1",
   "20261223T122635Z-ee941bd9",
   "20261221T131023Z-41d290d4",
   "20261219T105124Z-660c68ad",
-  "20261218T112634Z-e6b8bda5",
-  "20261217T114529Z-19a1ca69"
+  "20261218T112634Z-e6b8bda5"
  ]
 }
